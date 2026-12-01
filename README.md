@@ -413,3 +413,7 @@ The UI reconciles three sources on every refresh:
 
 So `running` = live tmux session, `orphan` = working tree on disk without a live
 session, `missing` = tracked but the working tree is gone.
+
+## License
+
+[0BSD](LICENSE): free to use, copy, modify and distribute, with or without fee, without attribution. Provided as is, without warranty.
